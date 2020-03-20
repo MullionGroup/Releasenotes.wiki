@@ -1,8 +1,9 @@
 # FLINTPRO Release-v1.0.0 
 ***
-Released on 21 March 2020.
+Released on 21 March 2020, Created By Mullion Group.
 ## What's new
 * ### DATA UPLOAD
+    * Upload polygons with subareas - [441767928](https://mulliongroup-team.monday.com/boards/383514962/pulses/441767928)
     * Get appropriate classifications to display for data type - [465456786](https://mulliongroup-team.monday.com/boards/383514962/pulses/465456786)
     * Data Library - upload status panel - [455932968](https://mulliongroup-team.monday.com/boards/383514962/pulses/455932968)
     * Validate geojson file and display errors (via CMS mappings) based on codes returned - [481602863](https://mulliongroup-team.monday.com/boards/383514962/pulses/481602863), [447886403](https://mulliongroup-team.monday.com/boards/383514962/pulses/447886403)
