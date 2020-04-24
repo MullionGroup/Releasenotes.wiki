@@ -2,7 +2,7 @@
 ***
 Released on 24 April 2020, Created By Mullion Group.
 ## What's new
-* ### Management Regime
+* ### Management Scenarios
     * Simplified management regime software implementation   - [441767364](https://mulliongroup-team.monday.com/boards/383514962/pulses/441767364)
     * Show scenario readiness - [536481724](https://mulliongroup-team.monday.com/boards/383514962/pulses/536481724)
     * Warning (and disabled Save btn) when regime dates are changed after events added - [536484364](https://mulliongroup-team.monday.com/boards/383514962/pulses/536484364)
