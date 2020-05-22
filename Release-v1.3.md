@@ -13,6 +13,6 @@ Released on 22 May 2020, Created By Mullion Group.
     * Usability improvement of compare run feature - [502363185](https://mulliongroup-team.monday.com/boards/383514962/pulses/502363185)
 ## Bug Fixes
 * Stock change handling for reports - [535446774](https://mulliongroup-team.monday.com/boards/383514962/pulses/535446774)
-* DU : Raster uploads fix using signed urls = [562328001](https://mulliongroup-team.monday.com/boards/383514962/pulses/562328001)
+* DU : Raster uploads fix using signed urls - [562328001](https://mulliongroup-team.monday.com/boards/383514962/pulses/562328001)
 
 **NOTE : DU - DataUpload, DB - Database**
