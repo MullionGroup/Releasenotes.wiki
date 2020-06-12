@@ -8,6 +8,8 @@ Released on 12 June 2020, Created By Mullion Group.
     * Additional Functionality - [579882833](https://mulliongroup-team.monday.com/boards/383514962/pulses/579882833)
 * #### Edit Databases
     * Refinements - [576233372](https://mulliongroup-team.monday.com/boards/383514962/pulses/576233372)
+* #### Compare runs
+    * Pool grouping and legend - [579708674](https://mulliongroup-team.monday.com/boards/383514962/pulses/579708674)
 ## Bug Fixes
 * ED: Change tables hanging - [598811664](https://mulliongroup-team.monday.com/boards/383514962/pulses/598811664)
 * MR: Incorrect grouping of sub-concessions - [598803633](https://mulliongroup-team.monday.com/boards/383514962/pulses/598803633)
