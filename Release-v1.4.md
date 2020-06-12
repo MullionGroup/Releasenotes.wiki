@@ -10,6 +10,8 @@ Released on 12 June 2020, Created By Mullion Group.
     * Refinements - [576233372](https://mulliongroup-team.monday.com/boards/383514962/pulses/576233372)
 * #### Compare runs
     * Pool grouping and legend - [579708674](https://mulliongroup-team.monday.com/boards/383514962/pulses/579708674)
+* #### Portfolio runs
+    * End to end model of backend carbon stock simulation - [565673851](https://mulliongroup-team.monday.com/boards/383514962/pulses/565673851)
 ## Bug Fixes
 * ED: Change tables hanging - [598811664](https://mulliongroup-team.monday.com/boards/383514962/pulses/598811664)
 * MR: Incorrect grouping of sub-concessions - [598803633](https://mulliongroup-team.monday.com/boards/383514962/pulses/598803633)
