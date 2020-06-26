@@ -19,4 +19,6 @@ Released on 26 June 2020, Created By Mullion Group.
 * MR selected DB and overlay is intermittently not being set - [598620350](https://mulliongroup-team.monday.com/boards/383514962/pulses/598620350)
 * In building a Simulation, multiple classifications for a required DataLayer (in SimConfig) causes the FE not to progress when the "Run FLINTpro" button is hit - [609680604](https://mulliongroup-team.monday.com/boards/383514962/pulses/609680604)
 * Fix for the status updation of the runs
+
+
 **NOTE : VA - Visualization and Analysis, MR - Management Regime**
