@@ -6,3 +6,4 @@
 * ## [Release-v1.3](https://github.com/MullionGroup/Releasenotes/wiki/Release-v1.3)
 * ## [Release-v1.4](https://github.com/MullionGroup/Releasenotes/wiki/Release-v1.4)
 * ## [Release-v1.5](https://github.com/MullionGroup/Releasenotes/wiki/Release-v1.5)
+* ## [Release-v1.7](https://github.com/MullionGroup/Releasenotes/wiki/Release-v1.7)
