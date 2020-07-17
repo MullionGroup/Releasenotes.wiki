@@ -19,5 +19,5 @@ Released on 17 July 2020, Created By Mullion Group.
 * If filter list is empty the Vis page doesn't function correctly - [630316176](https://mulliongroup-team.monday.com/boards/383514962/pulses/630316176)
 * When using a config with Optional DL I need to hit the next button on Spacial Outputs select Twice - [630834303](https://mulliongroup-team.monday.com/boards/383514962/pulses/630834303)
 * Runs of status Error and Processing should not be shown/available outside of Run Library - [639381239](https://mulliongroup-team.monday.com/boards/383514962/pulses/639381239)
-
+* Data Upload Fix 
 
